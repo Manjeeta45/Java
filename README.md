@@ -10,7 +10,7 @@ void add() {
 }
 void sub() {
     System.out.println("Subtraction: " + (a - b));
-}
+} 
 void mul() {
     System.out.println("Multiplication: " + (a * b));
 }
